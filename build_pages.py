@@ -205,7 +205,7 @@ def signup_box(source):
                       body: new URLSearchParams(new FormData(f)) }})
       .then(function (r) {{ return r.json(); }})
       .then(function (d) {{
-        if (d.ok) {{ f.hidden = true; m.textContent = "You're on the list. The next one lands before it airs."; }}
+        if (d.ok) {{ f.hidden = true; m.textContent = "Almost there. Check your inbox and click the confirm link."; }}
         else {{ b.disabled = false; m.textContent = d.error || "That didn't work. Try again."; }}
       }})
       .catch(function () {{ b.disabled = false; m.textContent = "Couldn't reach the list. Try again in a minute."; }});
