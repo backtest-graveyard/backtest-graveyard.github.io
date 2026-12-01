@@ -260,5 +260,19 @@
    "COIN was the #2 contributor.",
    "Universe survivorship is unfixed. Results are an upper bound."
   ]
+ },
+ "zero_dte": {
+  "summary": "An interview described selling same-day (0DTE) index options as \"really quite profitable.\" The trade as described, a same-day SPY iron condor for about $0.50 a share, was simulated unlevered from 2018-01 to 2026-09-04 over 2,181 trading days. With implied vol assumed at 1.15× trailing realized vol it made 13.64% a year against 14.43% for SPY buy-and-hold, and with no premium (1.00×) it made 6.37%. Five real premium-selling funds all trailed their index. The interview's \"cheap protection\" put butterfly, tested on the S&P 500 from 1990, beat the unhedged baseline in 0 of 48 configurations, and hedge buyers recovered about 54¢ per $1 of premium. It pays at −15%, not in a crash.",
+  "meta": "0DTE iron condor, unlevered: 13.64% a year at best vs 14.43% for SPY, and five premium-selling funds all trailed their index. Verdict: wrong trade.",
+  "source_lines": [
+   "SPY, 2018-01 → 2026-09-04, 2,181 trading days, Alpaca SIP daily bars.",
+   "| 1.15× trailing RV *(premium assumed)* | ±1.10% | **13.64%** | 5.30 | −4.10% | 3.33 |",
+   "| 1.00× *(no premium)* | ±0.91% | 6.37% | 2.05 | −8.01% | 0.80 |",
+   "| **SPY buy & hold (total return)** | — | **14.43%** | 0.96 | −34.18% | 0.38 |",
+   "All five trailed their index on return.",
+   "Across the 48-config grid (8 structures × 30/60/90 DTE × 0.5%/1% budgets), 0 beat the baseline.",
+   "Hedge buyers recovered about **54¢ per $1** of premium.",
+   "**It pays at −15%, not in a crash.**"
+  ]
  }
 }

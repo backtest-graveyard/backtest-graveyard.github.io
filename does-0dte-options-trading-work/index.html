@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does 0DTE Options Trading Work? The Iron Condor, Tested | The Backtest Graveyard</title>
+<meta name="description" content="0DTE iron condor, unlevered: 13.64% a year at best vs 14.43% for SPY, and five premium-selling funds all trailed their index. Verdict: wrong trade.">
+<link rel="canonical" href="https://backtest-graveyard.github.io/does-0dte-options-trading-work/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Does 0DTE Options Trading Work? The Iron Condor, Tested | The Backtest Graveyard">
+<meta property="og:description" content="0DTE iron condor, unlevered: 13.64% a year at best vs 14.43% for SPY, and five premium-selling funds all trailed their index. Verdict: wrong trade.">
+<meta property="og:url" content="https://backtest-graveyard.github.io/does-0dte-options-trading-work/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "0DTE Options, Tested: The Edge Is Real. It Still Lost to the Index.", "description": "0DTE iron condor, unlevered: 13.64% a year at best vs 14.43% for SPY, and five premium-selling funds all trailed their index. Verdict: wrong trade.", "thumbnailUrl": ["https://i.ytimg.com/vi/MwvjikobKiM/hqdefault.jpg"], "uploadDate": "2026-12-01T14:00:31Z", "contentUrl": "https://www.youtube.com/watch?v=MwvjikobKiM", "embedUrl": "https://www.youtube-nocookie.com/embed/MwvjikobKiM", "url": "https://backtest-graveyard.github.io/does-0dte-options-trading-work/"}</script>
+<style>
+:root { color-scheme: light dark; --fg:#1a1a1a; --muted:#666; --bg:#fdfdfc;
+        --line:#ddd; --accent:#6b2020; }
+@media (prefers-color-scheme: dark) {
+  :root { --fg:#e8e8e8; --muted:#9a9a9a; --bg:#161616; --line:#333;
+          --accent:#d98a8a; } }
+* { box-sizing: border-box; }
+body { margin:0; padding:2rem 1.25rem 4rem; background:var(--bg); color:var(--fg);
+       font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+main { max-width: 42rem; margin: 0 auto; }
+h1 { font-size:1.6rem; line-height:1.25; margin:0 0 .5rem; }
+.sub { color:var(--muted); margin:0 0 1.5rem; }
+.crumb { font-size:.9rem; margin:0 0 1rem; }
+.stamp { display:inline-block; margin:.25rem 0 1.25rem; padding:.3rem .8rem; border:3px solid var(--accent);
+         color:var(--accent); font-weight:800; letter-spacing:.06em; transform:rotate(-2deg);
+         border-radius:4px; }
+h2 { font-size:1.05rem; margin:2rem 0 .5rem; padding-bottom:.3rem;
+     border-bottom:1px solid var(--line); }
+ul { list-style:none; padding:0; margin:0; }
+li { padding:.45rem 0; border-bottom:1px solid var(--line); }
+li:last-child { border-bottom:0; }
+a { color:var(--accent); text-decoration:none; word-break:break-word; }
+a:hover { text-decoration:underline; }
+.cap { display:block; font-size:.9rem; color:var(--muted); }
+figure { margin:1.5rem 0; }
+figure img { display:block; width:100%; height:auto; border-radius:4px; background:#1b1b1b; }
+.video { position:relative; aspect-ratio:16/9; margin:1.5rem 0; background:#000; border-radius:4px; overflow:hidden; }
+.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.dl { display:inline-block; margin:.5rem 0; padding:.6rem 1rem; border-radius:6px;
+      background:var(--accent); color:#fff; font-weight:600; }
+.dl:hover { text-decoration:none; opacity:.9; }
+.signup { border:1px solid var(--line); border-radius:6px; padding:1rem; margin:2rem 0; }
+.signup p { margin:0 0 .6rem; }
+.signup form { display:flex; gap:.5rem; flex-wrap:wrap; }
+.signup input[type=email] { flex:1 1 14rem; padding:.55rem .7rem; font:inherit; color:var(--fg);
+      background:var(--bg); border:1px solid var(--line); border-radius:6px; }
+.signup button { padding:.55rem 1rem; font:inherit; font-weight:600; color:#fff; background:var(--accent);
+      border:0; border-radius:6px; cursor:pointer; }
+.signup .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+.signup [role=status]:empty { display:none; }
+footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line);
+         color:var(--muted); font-size:.85rem; }
+</style></head>
+<body><main>
+<p class="crumb"><a href="/episodes/">&larr; All episodes</a></p>
+<h1>Does 0DTE Options Trading Work? The Iron Condor, Tested</h1>
+<div class="stamp">WRONG TRADE.</div>
+<p>An interview described selling same-day (0DTE) index options as &quot;really quite profitable.&quot; The trade as described, a same-day SPY iron condor for about $0.50 a share, was simulated unlevered from 2018-01 to 2026-09-04 over 2,181 trading days. With implied vol assumed at 1.15× trailing realized vol it made 13.64% a year against 14.43% for SPY buy-and-hold, and with no premium (1.00×) it made 6.37%. Five real premium-selling funds all trailed their index. The interview&#x27;s &quot;cheap protection&quot; put butterfly, tested on the S&amp;P 500 from 1990, beat the unhedged baseline in 0 of 48 configurations, and hedge buyers recovered about 54¢ per $1 of premium. It pays at −15%, not in a crash.</p>
+<figure><img src="chart_sweep.webp" width="1200" height="365" alt="0DTE options backtest chart: sweep"></figure>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/MwvjikobKiM" title="0DTE Options, Tested: The Edge Is Real. It Still Lost to the Index." loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<figure><img src="chart_funds.webp" width="1200" height="361" alt="0DTE options backtest chart: funds" loading="lazy"></figure>
+<h2>The receipts</h2>
+<p>The code and result files behind every number on this page.</p>
+<a class="dl" href="https://github.com/backtest-graveyard/backtest-graveyard/tree/main/ep22-0dte-options">Browse the receipts for this episode</a>
+<section class="signup" aria-label="Email sign-up">
+<p><strong>Get the next autopsy by email.</strong> <span class="cap">The full receipts notebook, and the next test before it airs. Unsubscribe any time. Not financial advice.</span></p>
+<form action="https://graveyard-list.graveyard-list.workers.dev/api/subscribe" method="post" data-signup>
+<input type="hidden" name="source" value="/does-0dte-options-trading-work/">
+<div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<input type="email" name="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
+<button type="submit">Send it to me</button>
+</form>
+<p class="cap" role="status" data-signup-msg></p>
+<p class="cap"><a href="/email-privacy.html">What gets stored, and how to leave</a></p>
+<script>
+(function () {
+  var f = document.currentScript.parentNode.querySelector("form[data-signup]");
+  var m = f.parentNode.querySelector("[data-signup-msg]");
+  f.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var b = f.querySelector("button"); b.disabled = true; m.textContent = "Sending...";
+    fetch(f.action, { method: "POST", headers: { accept: "application/json" },
+                      body: new URLSearchParams(new FormData(f)) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d.ok) { f.hidden = true; m.textContent = "Almost there. Check your inbox and click the confirm link."; }
+        else { b.disabled = false; m.textContent = d.error || "That didn't work. Try again."; }
+      })
+      .catch(function () { b.disabled = false; m.textContent = "Couldn't reach the list. Try again in a minute."; });
+  });
+})();
+</script>
+</section>
+<h2>Related autopsies</h2>
+<ul>
+<li><a href="/are-covered-call-etfs-worth-it/">Are Covered Call ETFs Like QYLD and JEPI Worth It? Tested</a><span class="cap">Verdict: YOUR OWN MONEY.</span></li>
+<li><a href="/dollar-cost-averaging-vs-lump-sum/">Dollar-Cost Averaging vs Lump Sum: Which Wins? 100 Years of Data</a><span class="cap">Verdict: SAFER, NOT RICHER.</span></li>
+<li><a href="/does-gex-gamma-exposure-work/">Does GEX (Gamma Exposure) Predict the Market? The Viral Claim, Tested</a><span class="cap">Verdict: HALF-REAL.</span></li>
+</ul>
+<footer>
+Nothing on this site is financial advice. All results are historical simulations;
+simulations are not predictions. <a href="/">Links &amp; corrections</a> &middot;
+<a href="/episodes/">All episodes</a> &middot; <a href="/privacy.html">Privacy</a>
+</footer>
+</main></body></html>

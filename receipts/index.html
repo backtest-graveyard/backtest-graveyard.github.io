@@ -22,13 +22,13 @@ img { max-width:100%; height:auto; border:1px solid var(--line); border-radius:4
 table { border-collapse:collapse; width:100%; font-size:.92rem; }
 th, td { text-align:left; padding:.35rem .5rem; border-bottom:1px solid var(--line); vertical-align:top; }</style></head><body><main>
 <h1>The Receipts Notebook</h1>
-<p class="sub">The Backtest Graveyard. Every aired episode in one file. Updated 2026-11-28.</p>
+<p class="sub">The Backtest Graveyard. Every aired episode in one file. Updated 2026-12-01.</p>
 <p>Every episode ends with a verdict. This is where the verdicts come from.</p>
 <p>One section per episode: what got tested, where the data came from, how to rerun it, and what the test said. Every figure is quoted word for word from that episode&#x27;s write-up in the public receipts repo. The code cell under each section goes and checks. Run it and it prints the line each figure came from. If one ever comes back MISSING, the write-up changed and I owe you a correction.</p>
 <p>Not financial advice, and I&#x27;m not licensed to give it. A backtest is a simulation of the past. It isn&#x27;t a prediction, and nothing here tells you what to buy.</p>
 <p>How to use it. Read it as it is, or <a href="https://colab.research.google.com/github/backtest-graveyard/backtest-graveyard.github.io/blob/main/receipts/receipts_notebook.ipynb">open it in Colab</a> and pick Runtime, then Run all. No account, no keys, nothing to install. The checks read the write-ups straight from GitHub. Rerunning a backtest itself is different: use the command under each episode, and some of them need your own market-data keys. Each section says which. All the code and charts live in <a href="https://github.com/backtest-graveyard/backtest-graveyard">the receipts repo</a>.</p>
 <h2>The scoreboard</h2>
-<table><thead><tr><th>Ep</th><th>Test</th><th>Stamp</th></tr></thead><tbody><tr><td>1</td><td><a href="#ep01">The Overnight Effect</a></td><td>DEAD.</td></tr><tr><td>2</td><td><a href="#ep02">Gap-and-Go</a></td><td>DEAD.</td></tr><tr><td>3</td><td><a href="#ep03">The Kelly Criterion</a></td><td>WORSE.</td></tr><tr><td>4</td><td><a href="#ep04">The 51% → $100 Billion Math</a></td><td>NOT AN EDGE.</td></tr><tr><td>5</td><td><a href="#ep05">GEX and Dealer Hedging</a></td><td>HALF-REAL.</td></tr><tr><td>6</td><td><a href="#ep06">Market-Neutral Stat-Arb</a></td><td>NOT AT RETAIL.</td></tr><tr><td>7</td><td><a href="#ep07">Kronos, the &quot;GPT for candlesticks&quot; AI</a></td><td>BEATEN BY A FORMULA.</td></tr><tr><td>8</td><td><a href="#ep08">The Viral &quot;VIX Cheat Sheet&quot;</a></td><td>HALF-TRUE.</td></tr><tr><td>9</td><td><a href="#ep09">Buy QQQM Below Its 200-Day, Trail Out With a 2% Stop</a></td><td>BEATEN BY DOING NOTHING.</td></tr><tr><td>10</td><td><a href="#ep10">MACD + the &quot;Profitability Multiplier&quot; Volume Filter</a></td><td>A THROTTLE, NOT AN EDGE.</td></tr><tr><td>11</td><td><a href="#ep11">Dollar-Cost Averaging vs. Lump-Sum</a></td><td>SAFER, NOT RICHER.</td></tr><tr><td>12</td><td><a href="#ep12">How Much Backtesting Is Enough?</a></td><td>NOT THE QUESTION.</td></tr><tr><td>13</td><td><a href="#ep13">TQQQ &quot;Just Buy 3x And Hold&quot;</a></td><td>WORSE RIDE.</td></tr><tr><td>14</td><td><a href="#ep14">RSI-2 &quot;It Calls The Bottom&quot;</a></td><td>NOT AN EDGE.</td></tr><tr><td>15</td><td><a href="#ep15">The Momentum Factor, Retail Edition</a></td><td>JUST BETA.</td></tr><tr><td>16</td><td><a href="#ep16">The Golden Cross (50/200)</a></td><td>JUST A SEATBELT.</td></tr><tr><td>17</td><td><a href="#ep17">HedgeFundie&#x27;s Excellent Adventure (HFEA)</a></td><td>THE HEDGE BROKE.</td></tr><tr><td>18</td><td><a href="#ep18">Covered-Call Income ETFs</a></td><td>YOUR OWN MONEY.</td></tr><tr><td>19</td><td><a href="#ep19">Sell in May and Go Away</a></td><td>STAY IN MAY.</td></tr><tr><td>20</td><td><a href="#ep20">4-Hour vs Daily, Crypto: The Re-Test</a></td><td>REVERSED.</td></tr><tr><td>21</td><td><a href="#ep21">Buffett&#x27;s Rules, Tested</a></td><td>NOT VALIDATED.</td></tr></tbody></table>
+<table><thead><tr><th>Ep</th><th>Test</th><th>Stamp</th></tr></thead><tbody><tr><td>1</td><td><a href="#ep01">The Overnight Effect</a></td><td>DEAD.</td></tr><tr><td>2</td><td><a href="#ep02">Gap-and-Go</a></td><td>DEAD.</td></tr><tr><td>3</td><td><a href="#ep03">The Kelly Criterion</a></td><td>WORSE.</td></tr><tr><td>4</td><td><a href="#ep04">The 51% → $100 Billion Math</a></td><td>NOT AN EDGE.</td></tr><tr><td>5</td><td><a href="#ep05">GEX and Dealer Hedging</a></td><td>HALF-REAL.</td></tr><tr><td>6</td><td><a href="#ep06">Market-Neutral Stat-Arb</a></td><td>NOT AT RETAIL.</td></tr><tr><td>7</td><td><a href="#ep07">Kronos, the &quot;GPT for candlesticks&quot; AI</a></td><td>BEATEN BY A FORMULA.</td></tr><tr><td>8</td><td><a href="#ep08">The Viral &quot;VIX Cheat Sheet&quot;</a></td><td>HALF-TRUE.</td></tr><tr><td>9</td><td><a href="#ep09">Buy QQQM Below Its 200-Day, Trail Out With a 2% Stop</a></td><td>BEATEN BY DOING NOTHING.</td></tr><tr><td>10</td><td><a href="#ep10">MACD + the &quot;Profitability Multiplier&quot; Volume Filter</a></td><td>A THROTTLE, NOT AN EDGE.</td></tr><tr><td>11</td><td><a href="#ep11">Dollar-Cost Averaging vs. Lump-Sum</a></td><td>SAFER, NOT RICHER.</td></tr><tr><td>12</td><td><a href="#ep12">How Much Backtesting Is Enough?</a></td><td>NOT THE QUESTION.</td></tr><tr><td>13</td><td><a href="#ep13">TQQQ &quot;Just Buy 3x And Hold&quot;</a></td><td>WORSE RIDE.</td></tr><tr><td>14</td><td><a href="#ep14">RSI-2 &quot;It Calls The Bottom&quot;</a></td><td>NOT AN EDGE.</td></tr><tr><td>15</td><td><a href="#ep15">The Momentum Factor, Retail Edition</a></td><td>JUST BETA.</td></tr><tr><td>16</td><td><a href="#ep16">The Golden Cross (50/200)</a></td><td>JUST A SEATBELT.</td></tr><tr><td>17</td><td><a href="#ep17">HedgeFundie&#x27;s Excellent Adventure (HFEA)</a></td><td>THE HEDGE BROKE.</td></tr><tr><td>18</td><td><a href="#ep18">Covered-Call Income ETFs</a></td><td>YOUR OWN MONEY.</td></tr><tr><td>19</td><td><a href="#ep19">Sell in May and Go Away</a></td><td>STAY IN MAY.</td></tr><tr><td>20</td><td><a href="#ep20">4-Hour vs Daily, Crypto: The Re-Test</a></td><td>REVERSED.</td></tr><tr><td>21</td><td><a href="#ep21">Buffett&#x27;s Rules, Tested</a></td><td>NOT VALIDATED.</td></tr><tr><td>22</td><td><a href="#ep22">0DTE Options</a></td><td>WRONG TRADE.</td></tr></tbody></table>
 <h2 id="ep01">Ep 1. The Overnight Effect</h2>
 <p><span class="stamp">DEAD.</span></p>
 <p><strong>The test.</strong> A viral post claimed that buying Micron (MU) at every close and selling at every open made a fortune. The test checked whether the overnight/intraday split is real, then whether it can be harvested every night or only across earnings nights. The kill tests dropped the best nights and swapped the hand-picked names for a point-in-time universe (only names you could have listed back then).</p>
@@ -96,9 +96,9 @@ found   ep03-kelly-sizing/README.md line 28
         | Constant-risk (vol-target) | 0.35 | +51.2% | 2.05 | 1.96 | −6.2% |
 found   ep03-kelly-sizing/README.md line 31
         | Kelly ×1.00 (full) | 0.58 | +47.6% | 1.42 | 2.05 | −8.5% |
-found   ep03-kelly-sizing/README.md line 35
+found   ep03-kelly-sizing/README.md line 37
         More Kelly → worse return-to-drawdown, and a deeper hole.
-found   ep03-kelly-sizing/README.md line 39
+found   ep03-kelly-sizing/README.md line 41
         Unmatched, on a single representative asset, full Kelly returned +416% vs +196% for constant-risk sizing over 5 years — a headline &quot;double.&quot;
 </div></details>
 <h2 id="ep04">Ep 4. The 51% → $100 Billion Math</h2>
@@ -513,9 +513,33 @@ found   ep21-buffett-screener/README.md line 48
 found   ep21-buffett-screener/README.md line 76
         Call: not validated, no capital. Kept as a discovery tool that produces a short list for human review.
 </div></details>
+<h2 id="ep22">Ep 22. 0DTE Options</h2>
+<p><span class="stamp">WRONG TRADE.</span></p>
+<p><strong>The test.</strong> An interview described selling same-day index options as really quite profitable. The trade as described, a same-day SPY iron condor for about $0.50 a share, was simulated unlevered against holding the index. Five real premium-selling funds were checked against their own index, and the interview&#x27;s cheap-protection put butterfly was tested as an overlay on buy-and-hold.</p>
+<p><strong>The data.</strong> Alpaca SIP daily bars for SPY from 2018-01 to 2026-09-04, with implied vol proxied from trailing 20-day realized vol because historical 0DTE option chains aren&#x27;t available. The butterfly test runs on SPX and VIX from 1990-01, priced off a skew surface fitted to the live SPY chain. The fund check uses dividend-adjusted Alpaca data.</p>
+<p><strong>Rerun it.</strong> You can&#x27;t fully. The original analysis scripts weren&#x27;t preserved in a reproducible form, so the folder publishes the result tables in source_numbers.json and the charts built from them.</p>
+<p><strong>The verdict.</strong> Real edge, wrong trade. The volatility premium is genuine, but unlevered the condor lost to holding SPY under every pricing assumption, all five funds trailed their index, and the butterfly pays at −15% and nothing in a real crash.</p>
+<p class="label">The numbers, quoted from the write-up:</p>
+<blockquote><p>| 1.00× (no premium) | ±0.91% | 6.37% | 2.05 | −8.01% | 0.80 |</p><p>| SPY buy &amp; hold (total return) | — | 14.43% | 0.96 | −34.18% | 0.38 |</p><p>All five trailed their index on return.</p><p>Across the 48-config grid (8 structures × 30/60/90 DTE × 0.5%/1% budgets), 0 beat the baseline.</p><p>Hedge buyers recovered about 54¢ per $1 of premium.</p><p>It pays at −15%, not in a crash. Payoff at expiry per $1, fly 95/85/75: 14.7× at −15%, 0 by −25%, 0 at −30% to −50%.</p></blockquote>
+<img src="https://raw.githubusercontent.com/backtest-graveyard/backtest-graveyard/main/ep22-0dte-options/charts/chart_sweep.png" alt="Ep 22 chart" loading="lazy">
+<p>Receipts: <a href="https://github.com/backtest-graveyard/backtest-graveyard/tree/main/ep22-0dte-options">ep22-0dte-options/</a> · Episode: <a href="https://www.youtube.com/watch?v=MwvjikobKiM">watch on YouTube</a></p>
+<p class="cap">Not financial advice. A backtest is a simulation of the past, not a prediction.</p>
+<details><summary>The check, run against the repo</summary><div class="out">found   ep22-0dte-options/README.md line 23
+        | 1.00× (no premium) | ±0.91% | 6.37% | 2.05 | −8.01% | 0.80 |
+found   ep22-0dte-options/README.md line 25
+        | SPY buy &amp; hold (total return) | — | 14.43% | 0.96 | −34.18% | 0.38 |
+found   ep22-0dte-options/README.md line 45
+        All five trailed their index on return.
+found   ep22-0dte-options/README.md line 62
+        Across the 48-config grid (8 structures × 30/60/90 DTE × 0.5%/1% budgets), 0 beat the baseline.
+found   ep22-0dte-options/README.md line 62
+        Hedge buyers recovered about 54¢ per $1 of premium.
+found   ep22-0dte-options/README.md line 64
+        It pays at −15%, not in a crash. Payoff at expiry per $1, fly 95/85/75: 14.7× at −15%, 0 by −25%, 0 at −30% to −50%.
+</div></details>
 <h2>The tally</h2>
 <p>One line to confirm the whole notebook against the repo.</p>
-<details><summary>The check, run against the repo</summary><div class="out">112 of 112 quoted figures found in the committed write-ups.
+<details><summary>The check, run against the repo</summary><div class="out">118 of 118 quoted figures found in the committed write-ups.
 </div></details>
 <p>Found an error? Open an issue on the receipts repo. Corrections get pinned.</p>
 <p class="cap">Not financial advice. A backtest is a simulation of the past, not a prediction.</p>

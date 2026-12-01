@@ -22,7 +22,7 @@ from PIL import Image, ImageChops
 
 ROOT = Path(__file__).resolve().parent
 CHANNEL = Path.home() / "Channel"
-SNAPSHOT = CHANNEL / "channel_status/snapshots/2026-11-27.json"
+SNAPSHOT = CHANNEL / "channel_status/snapshots/2026-12-01.json"
 BASE_URL = "https://backtest-graveyard.github.io"
 RECEIPTS = "https://github.com/backtest-graveyard/backtest-graveyard/tree/main/"
 YT_CHANNEL = "https://www.youtube.com/@TheBacktestGraveyard"
@@ -125,6 +125,10 @@ EPISODES = [
      "does-warren-buffetts-investment-strategy-work",
      "Does Warren Buffett's Investment Strategy Work as a Stock Screener? 10 Years Tested",
      "Buffett screener", ["chart_killtest", "chart_ladder"], {"quant", "passive"}),
+    (22, "zero_dte", "ep22-0dte-options", "MwvjikobKiM", "HALF", "WRONG TRADE.",
+     "does-0dte-options-trading-work",
+     "Does 0DTE Options Trading Work? The Iron Condor, Tested",
+     "0DTE options", ["chart_sweep", "chart_funds"], {"options", "income"}),
 ]
 
 CSS = """:root { color-scheme: light dark; --fg:#1a1a1a; --muted:#666; --bg:#fdfdfc;
