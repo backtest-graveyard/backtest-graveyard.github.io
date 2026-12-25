@@ -26,6 +26,7 @@ BUCKET_LABEL = {"DEAD": "Buried", "HALF": "Half-true", "KEEPER": "Survived",
 def main():
     today = date.today()
     _, live = mlc.load(today.isoformat())
+    live = [r for r in live if r["status"] == "aired"]  # the loader's date filter alone admits unaired rows
     counted = [r for r in live if r["bucket"] in mlc.COUNTED]
     tested = len(counted)
     buried = sum(r["bucket"] == "DEAD" for r in counted)
