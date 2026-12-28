@@ -77,7 +77,7 @@ the test, the number that decided it, and the code behind it.</p>
                       body: new URLSearchParams(new FormData(f)) })
       .then(function (r) { return r.json(); })
       .then(function (d) {
-        if (d.ok) { f.hidden = true; m.textContent = "Almost there. Check your inbox and click the confirm link."; }
+        if (d.ok) { f.hidden = true; m.innerHTML = "You&rsquo;re on the list. Here&rsquo;s the <a href='/receipts/'>receipts notebook</a> and the <a href='/six-tests-checklist.pdf'>six-tests checklist</a>."; }
         else { b.disabled = false; m.textContent = d.error || "That didn't work. Try again."; }
       })
       .catch(function () { b.disabled = false; m.textContent = "Couldn't reach the list. Try again in a minute."; });
