@@ -64,7 +64,7 @@ footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line);
 <p>The code and result files behind every number on this page.</p>
 <a class="dl" href="https://github.com/backtest-graveyard/backtest-graveyard/tree/main/ep08-vix-cheatsheet">Browse the receipts for this episode</a>
 <section class="signup" aria-label="Email sign-up">
-<p><strong>Get the next autopsy by email.</strong> <span class="cap">The full receipts notebook, and the next test before it airs. Unsubscribe any time. Not financial advice.</span></p>
+<p><strong>Get the one-page scorecard.</strong> <span class="cap">Every verdict that aired through December 2026, and the number behind it. You also get the full receipts notebook, and the next test before it airs. Unsubscribe any time. Not financial advice.</span></p>
 <form action="https://graveyard-list.graveyard-list.workers.dev/api/subscribe" method="post" data-signup>
 <input type="hidden" name="source" value="/does-the-vix-trading-strategy-work/">
 <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -84,7 +84,7 @@ footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line);
                       body: new URLSearchParams(new FormData(f)) })
       .then(function (r) { return r.json(); })
       .then(function (d) {
-        if (d.ok) { f.hidden = true; m.innerHTML = "You&rsquo;re on the list. Here&rsquo;s the <a href='/receipts/'>receipts notebook</a> and the <a href='/six-tests-checklist.pdf'>six-tests checklist</a>."; }
+        if (d.ok) { f.hidden = true; m.innerHTML = "You&rsquo;re on the list. Here&rsquo;s your <a href='/scorecard.pdf'>scorecard</a>. There&rsquo;s also the <a href='/receipts/'>receipts notebook</a> and the <a href='/six-tests-checklist.pdf'>six-tests checklist</a>."; }
         else { b.disabled = false; m.textContent = d.error || "That didn't work. Try again."; }
       })
       .catch(function () { b.disabled = false; m.textContent = "Couldn't reach the list. Try again in a minute."; });

@@ -189,7 +189,7 @@ def signup_box(source):
         return ""
     action = SIGNUP_ENDPOINT.rstrip("/") + "/api/subscribe"
     return f"""<section class="signup" aria-label="Email sign-up">
-<p><strong>Get the next autopsy by email.</strong> <span class="cap">The full receipts notebook, and the next test before it airs. Unsubscribe any time. Not financial advice.</span></p>
+<p><strong>Get the one-page scorecard.</strong> <span class="cap">Every verdict that aired through December 2026, and the number behind it. You also get the full receipts notebook, and the next test before it airs. Unsubscribe any time. Not financial advice.</span></p>
 <form action="{e(action)}" method="post" data-signup>
 <input type="hidden" name="source" value="{e(source)}">
 <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -209,7 +209,7 @@ def signup_box(source):
                       body: new URLSearchParams(new FormData(f)) }})
       .then(function (r) {{ return r.json(); }})
       .then(function (d) {{
-        if (d.ok) {{ f.hidden = true; m.innerHTML = "You&rsquo;re on the list. Here&rsquo;s the <a href='/receipts/'>receipts notebook</a> and the <a href='/six-tests-checklist.pdf'>six-tests checklist</a>."; }}
+        if (d.ok) {{ f.hidden = true; m.innerHTML = "You&rsquo;re on the list. Here&rsquo;s your <a href='/scorecard.pdf'>scorecard</a>. There&rsquo;s also the <a href='/receipts/'>receipts notebook</a> and the <a href='/six-tests-checklist.pdf'>six-tests checklist</a>."; }}
         else {{ b.disabled = false; m.textContent = d.error || "That didn't work. Try again."; }}
       }})
       .catch(function () {{ b.disabled = false; m.textContent = "Couldn't reach the list. Try again in a minute."; }});
@@ -221,7 +221,7 @@ def signup_box(source):
 
 EMAIL_PRIVACY_BODY = """<p class="crumb"><a href="/episodes/">&larr; All episodes</a></p>
 <h1>The email list: what's kept and how to leave</h1>
-<p class="sub">The Backtest Graveyard &mdash; last updated 27 November 2026</p>
+<p class="sub">The Backtest Graveyard &mdash; last updated 29 December 2026</p>
 
 <h2>What's collected</h2>
 <ul>
@@ -234,7 +234,7 @@ limit are deleted after 24 hours.</li>
 </ul>
 
 <h2>Why</h2>
-<p>To send you what the form offers: the receipts notebook and the next test before it airs.
+<p>To send you what the form offers: the scorecard, the receipts notebook and the next test before it airs.
 Nothing else.</p>
 
 <h2>Who else sees it</h2>
