@@ -221,11 +221,12 @@ def signup_box(source):
 
 EMAIL_PRIVACY_BODY = """<p class="crumb"><a href="/episodes/">&larr; All episodes</a></p>
 <h1>The email list: what's kept and how to leave</h1>
-<p class="sub">The Backtest Graveyard &mdash; last updated 29 December 2026</p>
+<p class="sub">The Backtest Graveyard &mdash; last updated 31 December 2026</p>
 
 <h2>What's collected</h2>
 <ul>
-<li><strong>Your email address.</strong> That's the only thing you type in.</li>
+<li><strong>Your email address.</strong> If you came for a free file, also whether you downloaded it
+and your answer to the one question, if you leave one.</li>
 <li><strong>When you signed up, and on which page.</strong> So there's a record that you asked for it.</li>
 <li><strong>Which version of the sign-up wording you saw.</strong> Same reason.</li>
 <li><strong>A scrambled (salted, one-way hashed) copy of your IP address.</strong> Used only to stop
